@@ -2,7 +2,7 @@
 
 Example of some of endpoints can be: 
 
-| Method | Resource path `PREFIX=^/v1/accounts/`         |
+| Method | Resource path                                 |
 | ------:|-----------------------------------------------|
 |`POST`  |`/products/{mat}or{drinks}$`                   |
 |`GET`   |`/products/{product_id}$`                      |
